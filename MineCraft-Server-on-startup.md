@@ -1,6 +1,6 @@
 # Running a Minecraft Server on Startup
 
-## Install Webmin
+## [Install Webmin](https://github.com/Nicon4454/linux-stuff/wiki/Installing-Webmin-on-Ubuntu)
 
 First, ensure you have Webmin installed on your system. If not, follow the installation instructions for your specific distribution.
 
