@@ -1,5 +1,3 @@
-# Installing Webmin on Ubuntu
-
 ## Introduction
 
 Webmin is a web-based system configuration tool for Unix-like systems. It allows you to manage system settings, user accounts, services, and more through a web interface. This guide will walk you through the steps to install Webmin on Ubuntu.
