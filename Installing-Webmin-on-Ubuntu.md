@@ -1,4 +1,3 @@
-```markdown
 # Installing Webmin on Ubuntu
 
 ## Introduction
