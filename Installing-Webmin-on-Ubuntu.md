@@ -58,5 +58,3 @@ Congratulations! You have successfully installed Webmin on your Ubuntu system. Y
 
 For more information and advanced configurations, refer to the [Webmin documentation](https://doxfer.webmin.com/Webmin/Main_Page).
 ```
-
-Copy and paste this raw Markdown code into your GitHub wiki editor to create the formatted page.
